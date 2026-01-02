@@ -1,0 +1,20 @@
+body{
+    background-color:black;
+
+}
+
+
+.homeabout .three-box{
+    
+    padding:20px;
+    background-color:white;
+    border-radius:20% 0;
+    border-color:aqua;
+}
+.homeabout .three-box h1{
+    color:green;
+}
+
+.homeabout .three-box p{
+    color:black;
+}

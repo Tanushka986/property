@@ -1,0 +1,16 @@
+.homebanner{
+    background:linear-gradient(rgba(156, 60, 60,0.2),rgba(209, 109, 109,0.2)), url(../../../src/assets/a.jpg) no-repeat scroll center;
+    background-size:cover;
+    height:80vh;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    
+
+    
+}
+
+.homebanner{
+    font-weight:500;}
